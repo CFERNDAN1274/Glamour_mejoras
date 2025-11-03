@@ -34,48 +34,69 @@
   <!-- Catálogo de productos -->
   <section id="productos" class="container my-4">
     <h3>Catálogo de Belleza</h3>
-    <table class="table table-bordered">
-      <thead>
-        <tr>
-          <th>Imagen</th>
-          <th>Producto</th>
-          <th>Precio</th>
-          <th>Descripción</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td><img src="../images/labialmate.jpg" alt="Labial Mate" class="img-thumbnail"></td>
-          <td>Labial Mate</td>
-          <td>$25.000</td>
-          <td>Color intenso y larga duración</td>
-        </tr>
-        <tr>
-          <td><img src="../images/cremahidratante.jpg" alt="Crema Hidratante" class="img-thumbnail"></td>
-          <td>Crema Hidratante</td>
-          <td>$35.000</td>
-          <td>Para piel seca</td>
-        </tr>
-        <tr>
-          <td><img src="../images/mascara.jpg" alt="Máscara de pestañas" class="img-thumbnail"></td>
-          <td>Máscara de pestañas</td>
-          <td>$30.000</td>
-          <td>Volumen máximo</td>
-        </tr>
-      </tbody>
-    </table>
-  </section>
-
+<table class="table table-hover table-striped table-bordered">
+  <thead>
+    <tr>
+      <th>Imagen</th>
+      <th>Producto</th>
+      <th>Precio</th>
+      <th>Descripción</th>
+      <th>Cantidad</th>
+      <th>Acción</th> <!-- Nueva columna -->
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><img src="../images/labialmate.jpg" alt="Labial Mate" class="img-thumbnail"></td>
+      <td><i class="fas fa-pump-soap me-2 text-glamour"></i> Labial Mate</td>
+      <td>$25.000</td>
+      <td>Color intenso y larga duración</td>
+      <td><input type="number" class="form-control cantidad-input" data-producto="Labial Mate" min="0" max="10"></td>
+      <td><button class="btn btn-glamour enviar-btn">Enviar</button></td>
+    </tr>
+    <tr>
+      <td><img src="../images/cremahidratante.jpg" alt="Crema Hidratante" class="img-thumbnail"></td>
+      <td><i class="fas fa-hand-sparkles me-2 text-glamour"></i> Crema Hidratante</td>
+      <td>$35.000</td>
+      <td>Para piel seca</td>
+      <td><input type="number" class="form-control cantidad-input" data-producto="Crema Hidratante" min="0" max="10"></td>
+      <td><button class="btn btn-glamour enviar-btn">Enviar</button></td>
+    </tr>
+    <tr>
+      <td><img src="../images/mascara.jpg" alt="Máscara de pestañas" class="img-thumbnail"></td>
+      <td><i class="fas fa-eye me-2 text-glamour"></i> Máscara de pestañas</td>
+      <td>$30.000</td>
+      <td>Volumen máximo</td>
+      <td><input type="number" class="form-control cantidad-input" data-producto="Máscara de pestañas" min="0" max="10"></td>
+      <td><button class="btn btn-glamour enviar-btn">Enviar</button></td>
+    </tr>
+  </tbody>
+</table>
+    
   <!-- Formulario de contacto -->
   <section id="contacto" class="container my-4">
     <h3>Contáctanos</h3>
     <form>
-      <input type="text" name="nombre" placeholder="Tu nombre" required autofocus><br><br>
-      <input type="email" name="correo" placeholder="Correo electrónico" required autocomplete="on"><br><br>
-      <input type="date" name="fecha" required><br><br>
-      <textarea name="mensaje" placeholder="Escribe tu mensaje" required></textarea><br><br>
-      <button type="submit" class="btn btn-primary">Enviar</button>
-    </form>
+     <form class="p-4 border rounded bg-light shadow-sm">
+  <div class="mb-3">
+    <label for="nombre" class="form-label">Nombre</label>
+    <input type="text" class="form-control" id="nombre" name="nombre" placeholder="Tu nombre" required autofocus>
+  </div>
+  <div class="mb-3">
+    <label for="correo" class="form-label">Correo electrónico</label>
+    <input type="email" class="form-control" id="correo" name="correo" placeholder="ejemplo@correo.com" required autocomplete="on">
+  </div>
+  <div class="mb-3">
+    <label for="fecha" class="form-label">Fecha de contacto</label>
+    <input type="date" class="form-control" id="fecha" name="fecha" required>
+  </div>
+  <div class="mb-3">
+    <label for="mensaje" class="form-label">Mensaje</label>
+    <textarea class="form-control" id="mensaje" name="mensaje" rows="4" placeholder="Escribe tu mensaje aquí..." required></textarea>
+  </div>
+  <button type="submit" class="btn btn-glamour w-100">Enviar</button>
+</form>
+
   </section>
 
   <!-- Pie de página -->
@@ -95,6 +116,7 @@
   </p>
 </footer>
 
-  
+  <script src="interactividad.js"></script>
 </body>
 </html>
+
